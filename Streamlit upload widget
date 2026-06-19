@@ -1,0 +1,6 @@
+import streamlit as st
+
+uploaded_file = st.file_uploader(
+    "Upload Excel File",
+    type=["xlsx"]
+)

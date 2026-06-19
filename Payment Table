@@ -1,0 +1,8 @@
+CREATE TABLE bills (
+    id INTEGER PRIMARY KEY,
+    bill_no TEXT,
+    bill_date DATE,
+    customer_name TEXT,
+    description TEXT,
+    bill_amount REAL
+);
